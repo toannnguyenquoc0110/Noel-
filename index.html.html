@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas from Vietnam</title>
+<meta name="claude:search" content="A colorful animated Christmas greeting card with a painted night scene: flying sleigh, snowman, twinkling tree, gifts and snow. Tap to open a family letter from Vietnam with looping Jingle Bells and Silent Night.">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Lora:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#3b2a8c,#0b1b45 55%,#06102b);font-family:Lora,Georgia,serif;color:#2a1a1a;display:flex;align-items:center;justify-content:center;padding:28px 16px;overflow-x:hidden}
+.frame{width:100%;max-width:470px;padding:10px;border-radius:30px;background:repeating-linear-gradient(45deg,#e0193c 0 16px,#fff 16px 32px);box-shadow:0 0 40px #ffd34d88;position:relative;z-index:1}
+.card{background:#fffaf0;border-radius:22px;padding:20px 24px 26px;text-align:center}
+h1{font-family:'Mountains of Christmas',Georgia,cursive;font-size:3.2rem;line-height:1.05;margin:8px 0;color:#d3122f;text-shadow:2px 2px 0 #ffd34d,4px 4px 0 #146b3a}
+.row{font-size:2.5rem;display:flex;justify-content:space-around}
+.row span{display:inline-block;animation:bob 1.6s ease-in-out infinite}
+.row span:nth-child(even){animation-delay:.5s}
+@keyframes bob{50%{transform:translateY(-9px) rotate(9deg)}}
+.scene{display:block;width:calc(100% + 48px);margin:-20px -24px 8px;border-radius:22px 22px 0 0}
+.tw{animation:blink 1.4s infinite}
+.sl{animation:fly 9s linear infinite}
+@keyframes fly{from{transform:translate(-180px,20px)}to{transform:translate(420px,-15px)}}
+@keyframes blink{50%{opacity:.25}}
+p{font-size:1.12rem;line-height:1.75;text-align:left;margin:14px 0}
+.sign{text-align:right;font-style:italic;color:#146b3a}
+button{font:700 1.5rem 'Mountains of Christmas',Georgia,serif;background:#d3122f;color:#fff;border:3px solid #ffd34d;border-radius:40px;padding:12px 30px;cursor:pointer}
+#letter,.open #cover{display:none}
+.open #letter{display:block;animation:pop .8s ease}
+@keyframes pop{from{opacity:0;transform:scale(.8)}}
+.fly{position:fixed;top:-40px;animation:fall linear infinite;pointer-events:none;color:#fff}
+@keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.fly{display:none}*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="frame"><main class="card" id="card">
+  <svg class="scene" viewBox="0 0 400 300" aria-hidden="true"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0a1440"/><stop offset="1" stop-color="#5b3fa8"/></linearGradient><linearGradient id="tr" x1="0" x2="1"><stop stop-color="#27b56a"/><stop offset="1" stop-color="#0b5c3a"/></linearGradient><radialGradient id="gl"><stop stop-color="#ffe9a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/></radialGradient></defs><rect width="400" height="300" fill="url(#sk)"/><circle class="tw" cx="301" cy="28" r="1.5" fill="#fff" style="animation-delay:-0.8s"/><circle class="tw" cx="26" cy="8" r="1" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="248" cy="103" r="1.5" fill="#fff" style="animation-delay:-0.8s"/><circle class="tw" cx="147" cy="133" r="1" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="219" cy="145" r="2" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="106" cy="152" r="2" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="381" cy="75" r="2" fill="#fff" style="animation-delay:-0.8s"/><circle class="tw" cx="359" cy="30" r="1.5" fill="#fff" style="animation-delay:-0.3s"/><circle class="tw" cx="55" cy="100" r="1.5" fill="#fff" style="animation-delay:-0.8s"/><circle class="tw" cx="235" cy="32" r="1" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="157" cy="32" r="1" fill="#fff" style="animation-delay:-0.6s"/><circle class="tw" cx="110" cy="100" r="1.5" fill="#fff" style="animation-delay:-0.9s"/><circle class="tw" cx="107" cy="139" r="2" fill="#fff" style="animation-delay:-0.6s"/><circle class="tw" cx="365" cy="136" r="1" fill="#fff" style="animation-delay:-0.6s"/><circle class="tw" cx="133" cy="162" r="1.5" fill="#fff" style="animation-delay:-0.3s"/><circle class="tw" cx="309" cy="38" r="1" fill="#fff" style="animation-delay:-0.5s"/><circle class="tw" cx="355" cy="142" r="1" fill="#fff" style="animation-delay:-0.1s"/><circle class="tw" cx="347" cy="76" r="1.5" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="202" cy="131" r="1" fill="#fff" style="animation-delay:-0.1s"/><circle class="tw" cx="115" cy="141" r="1" fill="#fff" style="animation-delay:-0.2s"/><circle class="tw" cx="94" cy="12" r="2" fill="#fff" style="animation-delay:-0.3s"/><circle class="tw" cx="351" cy="166" r="2" fill="#fff" style="animation-delay:-0.3s"/><circle class="tw" cx="201" cy="143" r="1.5" fill="#fff" style="animation-delay:-0.3s"/><circle class="tw" cx="355" cy="133" r="1" fill="#fff" style="animation-delay:-0.2s"/><circle class="tw" cx="312" cy="109" r="1" fill="#fff" style="animation-delay:-1.0s"/><circle class="tw" cx="133" cy="30" r="2" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="236" cy="122" r="1.5" fill="#fff" style="animation-delay:-0.8s"/><circle class="tw" cx="272" cy="117" r="1.5" fill="#fff" style="animation-delay:-0.3s"/><circle class="tw" cx="217" cy="29" r="1" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="144" cy="123" r="1.5" fill="#fff" style="animation-delay:-0.7s"/><circle class="tw" cx="96" cy="12" r="1" fill="#fff" style="animation-delay:-0.5s"/><circle class="tw" cx="136" cy="158" r="1.5" fill="#fff" style="animation-delay:-0.2s"/><circle class="tw" cx="265" cy="123" r="1.5" fill="#fff" style="animation-delay:-0.9s"/><circle class="tw" cx="138" cy="113" r="1.5" fill="#fff" style="animation-delay:-0.6s"/><circle cx="345" cy="52" r="48" fill="url(#gl)"/><circle cx="345" cy="52" r="24" fill="#fff3c4"/><g class="sl"><path d="M28 62Q70 80 150 52" stroke="#ffd34d" fill="none"/><g transform="translate(102 58)" stroke="#c98a4b" stroke-width="3" stroke-linecap="round" fill="#c98a4b"><ellipse cx="0" cy="0" rx="13" ry="7"/><path fill="none" d="M9-3 16-13M-8 5-15 15M7 5 15 14M17-18 13-27M18-18 25-26"/><circle cx="18" cy="-15" r="5"/><circle cx="23" cy="-14" r="2.5" fill="#ff3b4e" stroke="none"/></g><g transform="translate(143 46)" stroke="#c98a4b" stroke-width="3" stroke-linecap="round" fill="#c98a4b"><ellipse cx="0" cy="0" rx="13" ry="7"/><path fill="none" d="M9-3 16-13M-8 5-15 15M7 5 15 14M17-18 13-27M18-18 25-26"/><circle cx="18" cy="-15" r="5"/><circle cx="23" cy="-14" r="2.5" fill="#ff3b4e" stroke="none"/></g><path d="M18 58h36q2 20-18 20H24Z" fill="#e0193c"/><path d="M14 84h38q12 0 10-10" fill="none" stroke="#ffd34d" stroke-width="3"/><circle cx="36" cy="47" r="10" fill="#e0193c"/><circle cx="38" cy="38" r="6" fill="#ffd9bd"/><path d="M31 37 36 24 46 35Z" fill="#e0193c"/><circle cx="36" cy="24" r="3" fill="#fff"/><circle cx="40" cy="44" r="5" fill="#fff"/></g><path d="M0 250Q90 215 200 250T400 238V300H0Z" fill="#cfe3ff"/><path d="M0 275Q120 245 240 272T400 265V300H0Z" fill="#fff"/><rect x="191" y="248" width="18" height="24" fill="#7a4a2a"/><path d="M200 150 272 254Q200 275 128 254Z" fill="url(#tr)"/><path d="M200 118 258 212Q200 232 142 212Z" fill="url(#tr)"/><path d="M200 90 242 168Q200 186 158 168Z" fill="url(#tr)"/><path d="M166 158Q205 180 232 150M152 200Q205 226 248 194M138 243Q205 270 263 238" fill="none" stroke="#ffd34d" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/><circle cx="198" cy="128" r="11" fill="#ff3b4e" opacity=".3" class="tw"/><circle cx="198" cy="128" r="6" fill="#ff3b4e"/><circle cx="196" cy="126" r="1.8" fill="#fff"/><circle cx="183" cy="158" r="11" fill="#ffd34d" opacity=".3" class="tw"/><circle cx="183" cy="158" r="6" fill="#ffd34d"/><circle cx="181" cy="156" r="1.8" fill="#fff"/><circle cx="219" cy="156" r="11" fill="#4cc3ff" opacity=".3" class="tw"/><circle cx="219" cy="156" r="6" fill="#4cc3ff"/><circle cx="217" cy="154" r="1.8" fill="#fff"/><circle cx="167" cy="201" r="11" fill="#ff7ac6" opacity=".3" class="tw"/><circle cx="167" cy="201" r="6" fill="#ff7ac6"/><circle cx="165" cy="199" r="1.8" fill="#fff"/><circle cx="202" cy="192" r="11" fill="#ff3b4e" opacity=".3" class="tw"/><circle cx="202" cy="192" r="6" fill="#ff3b4e"/><circle cx="200" cy="190" r="1.8" fill="#fff"/><circle cx="232" cy="204" r="11" fill="#ffd34d" opacity=".3" class="tw"/><circle cx="232" cy="204" r="6" fill="#ffd34d"/><circle cx="230" cy="202" r="1.8" fill="#fff"/><circle cx="150" cy="244" r="11" fill="#4cc3ff" opacity=".3" class="tw"/><circle cx="150" cy="244" r="6" fill="#4cc3ff"/><circle cx="148" cy="242" r="1.8" fill="#fff"/><circle cx="181" cy="238" r="11" fill="#ff7ac6" opacity=".3" class="tw"/><circle cx="181" cy="238" r="6" fill="#ff7ac6"/><circle cx="179" cy="236" r="1.8" fill="#fff"/><circle cx="217" cy="246" r="11" fill="#ff3b4e" opacity=".3" class="tw"/><circle cx="217" cy="246" r="6" fill="#ff3b4e"/><circle cx="215" cy="244" r="1.8" fill="#fff"/><circle cx="250" cy="242" r="11" fill="#ffd34d" opacity=".3" class="tw"/><circle cx="250" cy="242" r="6" fill="#ffd34d"/><circle cx="248" cy="240" r="1.8" fill="#fff"/><circle class="tw" cx="200" cy="88" r="34" fill="url(#gl)"/><path d="M200 68 206 82 221 83 209 93 213 108 200 99 187 108 191 93 179 83 194 82Z" fill="#ffd34d"/><g><circle cx="65" cy="254" r="28" fill="#fff" stroke="#a9c4ee"/><circle cx="65" cy="212" r="19" fill="#fff" stroke="#a9c4ee"/><path d="M47 228q18 10 36 0l2 8q-20 10-40 0Z M76 234l8 24 9-3-7-22Z" fill="#e0193c"/><path d="M50 197h30M55 196v-22h20v22Z" stroke="#1d1d2b" stroke-width="5" fill="#1d1d2b"/><circle cx="59" cy="208" r="2.5"/><circle cx="72" cy="208" r="2.5"/><path d="M65 214 83 218 65 220Z" fill="#ff8a1f"/><circle cx="65" cy="248" r="3"/><circle cx="65" cy="262" r="3"/></g><rect x="285" y="242" width="38" height="38" rx="3" fill="#e0193c"/><path d="M304.0 242v38M285 261.0h38" stroke="#ffd34d" stroke-width="5"/><path d="M304.0 242q-18-18-3-14l3 14q18-18 3-14Z" fill="#ffd34d"/><rect x="327" y="252" width="30" height="30" rx="3" fill="#2f7de1"/><path d="M342.0 252v30M327 267.0h30" stroke="#fff" stroke-width="5"/><path d="M342.0 252q-18-18-3-14l3 14q18-18 3-14Z" fill="#fff"/><rect x="357" y="232" width="26" height="26" rx="3" fill="#ff7ac6"/><path d="M370.0 232v26M357 245.0h26" stroke="#fff3c4" stroke-width="5"/><path d="M370.0 232q-18-18-3-14l3 14q18-18 3-14Z" fill="#fff3c4"/><rect x="112" y="258" width="26" height="26" rx="3" fill="#ffb31f"/><path d="M125.0 258v26M112 271.0h26" stroke="#e0193c" stroke-width="5"/><path d="M125.0 258q-18-18-3-14l3 14q18-18 3-14Z" fill="#e0193c"/></svg>
+  <section id="cover">
+    <h1>A Christmas Surprise&nbsp;!</h1>
+    <p style="text-align:center">For Uncle Joe &amp; my lovely Aunt</p>
+    <button id="open">Open me&nbsp;! 🎄</button>
+  </section>
+  <section id="letter">
+    <h1>Merry Christmas&nbsp;!</h1>
+    <p>Dear Uncle Joe &amp; my lovely Aunt&nbsp;,</p>
+    <p>It’s Pi here&nbsp;, writing for our little family&nbsp;: Mom&nbsp;, Dad and me&nbsp;.</p>
+    <p>Thank you both so much for the Christmas gifts&nbsp;! They traveled halfway around the world and filled our home with warmth and joy&nbsp;. It means a lot to know you were thinking of us&nbsp;.</p>
+    <p>We wish you both great health&nbsp;, lots of laughter and a peaceful heart&nbsp;. Please take good care of each other&nbsp;.</p>
+    <p>If you ever get the chance&nbsp;, come visit us in Vietnam&nbsp;! There are two seats at our table waiting for you&nbsp;, and plenty of good food&nbsp;.</p>
+    <p>Merry Christmas and a Happy New Year&nbsp;!</p>
+    <p class="sign">With all our love&nbsp;,<br>Pi&nbsp;, Mom &amp; Dad 💝</p>
+  </section>
+</main></div>
+<script>
+const I=['❄','❄','❄','✨','❄','🎁'];
+for(let i=0;i<40;i++){const f=document.createElement('span');f.className='fly';f.textContent=I[i%I.length];f.style.left=Math.random()*100+'vw';f.style.fontSize=10+Math.random()*16+'px';f.style.animationDuration=7+Math.random()*9+'s';f.style.animationDelay=-Math.random()*14+'s';document.body.appendChild(f)}
+const N={C4:262,D4:294,E4:330,F4:349,G4:392,A4:440,B4:494,C5:523,D5:587,E5:659,F5:698,G5:784},B={C:131,F:175,G:196};
+const h='E5 1 E5 1 E5 2 E5 1 E5 1 E5 2 E5 1 G5 1 C5 1.5 D5 .5 E5 4 F5 1 F5 1 F5 1.5 F5 .5 F5 1 E5 1 E5 1 E5 .5 E5 .5 ';
+const jingle=h+'E5 1 D5 1 D5 1 E5 1 D5 2 G5 2 '+h+'G5 1 G5 1 F5 1 D5 1 C5 4';
+const a='G4 1.5 A4 .5 G4 1 E4 3 ',c='A4 2 A4 1 C5 1.5 B4 .5 A4 1 G4 1.5 A4 .5 G4 1 E4 3 ';
+const night=a+a+'D5 2 D5 1 B4 3 C5 2 C5 1 G4 3 '+c+c+'D5 2 D5 1 F5 1.5 D5 .5 B4 1 C5 3 E5 3 C5 1 G4 1 E4 1 G4 1.5 F4 .5 D4 1 C4 6';
+let ctx,out,noise;
+function tone(f,t,d,v,type){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(out);o.start(t);o.stop(t+d+.05)}
+function bell(t){const s=ctx.createBufferSource(),f=ctx.createBiquadFilter(),g=ctx.createGain();s.buffer=noise;f.type='highpass';f.frequency.value=7000;g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+.12);s.connect(f).connect(g).connect(out);s.start(t)}
+function part(str,t,u,chords,bar,bells){const s=str.split(' ');let x=t;for(let i=0;i<s.length;i+=2){const d=s[i+1]*u,f=N[s[i]];tone(f,x,d+.6,.22,'triangle');tone(f*2,x,d+.3,.05);x+=d}
+chords.split('').forEach((k,i)=>{const at=t+i*bar*u,len=bar*u;[1,2,2.52,3].forEach((m,j)=>tone(B[k]*m,at+j*len/4,len,j?.06:.14))});
+if(bells)for(let y=t;y<x;y+=u)bell(y);return x}
+function play(){let t=part(jingle,ctx.currentTime+.2,.27,'CCCCFCGGCCCCFCGC',4,true);t=part(night,t+1,.48,'CCGCFCFCGCGC',6,false);setTimeout(play,(t-ctx.currentTime+1)*1000)}
+function start(){ctx=new(window.AudioContext||window.webkitAudioContext)();out=ctx.createDynamicsCompressor();const m=ctx.createGain();m.gain.value=1.3;out.connect(m).connect(ctx.destination);noise=ctx.createBuffer(1,ctx.sampleRate*.15,ctx.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;play()}
+document.getElementById('open').onclick=()=>{document.getElementById('card').classList.add('open');scrollTo(0,0);try{start()}catch(e){}};
+addEventListener('pointerdown',()=>ctx&&ctx.resume());
+</script>
+</body>
+</html>
